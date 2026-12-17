@@ -1,0 +1,33 @@
+name: Atualizar mapa 3D
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '27 8 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/atividade.yml'
+      - 'profile/atualizar.py'
+permissions:
+  contents: write
+concurrency:
+  group: atividade-perfil
+  cancel-in-progress: false
+jobs:
+  mapa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: Consultar o calendário do GitHub
+        run: python3 profile/atualizar.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Salvar apenas o mapa
+        run: |
+          git add profile/atividade.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Atualiza mapa de contribuições"
+          git push
