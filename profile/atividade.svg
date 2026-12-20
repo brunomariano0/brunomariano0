@@ -10,8 +10,8 @@
     @media(prefers-reduced-motion:reduce){*{animation:none!important}}
     </style>
     <rect width="960" height="345" rx="16" fill="#0c1526"/>
-<text x="36" y="51" class="num">36</text><text x="89" y="50">contribuições</text>
-<text x="342" y="51" class="num">15</text><text x="395" y="50">dias ativos</text>
+<text x="36" y="51" class="num">34</text><text x="89" y="50">contribuições</text>
+<text x="342" y="51" class="num">14</text><text x="395" y="50">dias ativos</text>
 <text x="648" y="51" class="num">6</text><text x="681" y="50">máximo em um dia</text>
 <path d="M36 77H924" stroke="#2a3e5d"/>
 <path fill="#162441" d="M124.88 192.0h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M137.99 192.0l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-6.000s" fill="#203452" d="M124.88 188.00h13.11l13.11 -9.83h-13.11Z"/>
@@ -67,14 +67,14 @@
 <path fill="#162441" d="M865.56 216.0h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M878.67 216.0l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-2.800s" fill="#203452" d="M865.56 212.00h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M880.37 216.48h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M893.48 216.48l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-2.736s" fill="#203452" d="M880.37 212.48h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M895.19 216.96h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M908.30 216.96l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-2.672s" fill="#203452" d="M895.19 212.96h13.11l13.11 -9.83h-13.11Z"/>
-<path fill="#162441" d="M110.07 204.0h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M123.18 204.0l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-6.000s" fill="#203452" d="M110.07 200.00h13.11l13.11 -9.83h-13.11Z"/>
-<g class="bar" style="animation-delay:0.023s"><title>2025-12-22 · 3</title>
-<path fill="#3477d5" d="M124.88 204.48h13.11v-56.21h-13.11Z"/><path fill="#2156a7" d="M137.99 204.48l13.11 -9.83v-56.21l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.936s" fill="#56adfa" d="M124.88 148.27h13.11l13.11 -9.83h-13.11Z"/>
+<g class="bar" style="animation-delay:0.000s"><title>2025-12-22 · 3</title>
+<path fill="#3477d5" d="M110.07 204.0h13.11v-56.21h-13.11Z"/><path fill="#2156a7" d="M123.18 204.0l13.11 -9.83v-56.21l-13.11 9.83Z"/><path class="cap" style="animation-delay:-6.000s" fill="#56adfa" d="M110.07 147.79h13.11l13.11 -9.83h-13.11Z"/>
 </g>
-<path fill="#162441" d="M139.69 204.96h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M152.80 204.96l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.872s" fill="#203452" d="M139.69 200.96h13.11l13.11 -9.83h-13.11Z"/>
-<g class="bar" style="animation-delay:0.069s"><title>2026-01-05 · 1</title>
-<path fill="#395799" d="M154.51 205.44h13.11v-27.67h-13.11Z"/><path fill="#28447b" d="M167.62 205.44l13.11 -9.83v-27.67l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.808s" fill="#507bc2" d="M154.51 177.77h13.11l13.11 -9.83h-13.11Z"/>
+<path fill="#162441" d="M124.88 204.48h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M137.99 204.48l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.936s" fill="#203452" d="M124.88 200.48h13.11l13.11 -9.83h-13.11Z"/>
+<g class="bar" style="animation-delay:0.046s"><title>2026-01-05 · 1</title>
+<path fill="#395799" d="M139.69 204.96h13.11v-27.67h-13.11Z"/><path fill="#28447b" d="M152.80 204.96l13.11 -9.83v-27.67l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.872s" fill="#507bc2" d="M139.69 177.29h13.11l13.11 -9.83h-13.11Z"/>
 </g>
+<path fill="#162441" d="M154.51 205.44h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M167.62 205.44l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.808s" fill="#203452" d="M154.51 201.44h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M169.32 205.92h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M182.43 205.92l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.744s" fill="#203452" d="M169.32 201.92h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M184.14 206.4h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M197.25 206.4l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.680s" fill="#203452" d="M184.14 202.40h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M198.95 206.88h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M212.06 206.88l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.616s" fill="#203452" d="M198.95 202.88h13.11l13.11 -9.83h-13.11Z"/>
@@ -111,10 +111,10 @@
 <path fill="#162441" d="M658.17 221.76h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M671.28 221.76l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.632s" fill="#203452" d="M658.17 217.76h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M672.98 222.24h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M686.09 222.24l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.568s" fill="#203452" d="M672.98 218.24h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M687.8 222.72h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M700.91 222.72l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.504s" fill="#203452" d="M687.8 218.72h13.11l13.11 -9.83h-13.11Z"/>
-<path fill="#162441" d="M702.61 223.2h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M715.72 223.2l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.440s" fill="#203452" d="M702.61 219.20h13.11l13.11 -9.83h-13.11Z"/>
-<g class="bar" style="animation-delay:0.943s"><title>2026-09-28 · 1</title>
-<path fill="#395799" d="M717.42 223.68h13.11v-27.67h-13.11Z"/><path fill="#28447b" d="M730.53 223.68l13.11 -9.83v-27.67l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.376s" fill="#507bc2" d="M717.42 196.01h13.11l13.11 -9.83h-13.11Z"/>
+<g class="bar" style="animation-delay:0.920s"><title>2026-09-28 · 1</title>
+<path fill="#395799" d="M702.61 223.2h13.11v-27.67h-13.11Z"/><path fill="#28447b" d="M715.72 223.2l13.11 -9.83v-27.67l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.440s" fill="#507bc2" d="M702.61 195.53h13.11l13.11 -9.83h-13.11Z"/>
 </g>
+<path fill="#162441" d="M717.42 223.68h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M730.53 223.68l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.376s" fill="#203452" d="M717.42 219.68h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M732.24 224.16h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M745.35 224.16l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.312s" fill="#203452" d="M732.24 220.16h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M747.05 224.64h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M760.16 224.64l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.248s" fill="#203452" d="M747.05 220.64h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M761.86 225.12h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M774.97 225.12l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.184s" fill="#203452" d="M761.86 221.12h13.11l13.11 -9.83h-13.11Z"/>
@@ -125,21 +125,20 @@
 <path fill="#162441" d="M835.93 227.52h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M849.04 227.52l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-2.864s" fill="#203452" d="M835.93 223.52h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M850.75 228.0h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M863.86 228.0l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-2.800s" fill="#203452" d="M850.75 224.00h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M865.56 228.48h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M878.67 228.48l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-2.736s" fill="#203452" d="M865.56 224.48h13.11l13.11 -9.83h-13.11Z"/>
-<path fill="#162441" d="M880.37 228.96h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M893.48 228.96l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-2.672s" fill="#203452" d="M880.37 224.96h13.11l13.11 -9.83h-13.11Z"/>
-<path fill="#162441" d="M95.25 216.0h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M108.36 216.0l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-6.000s" fill="#203452" d="M95.25 212.00h13.11l13.11 -9.83h-13.11Z"/>
-<g class="bar" style="animation-delay:0.023s"><title>2025-12-23 · 2</title>
-<path fill="#3477d5" d="M110.07 216.48h13.11v-42.99h-13.11Z"/><path fill="#2156a7" d="M123.18 216.48l13.11 -9.83v-42.99l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.936s" fill="#56adfa" d="M110.07 173.49h13.11l13.11 -9.83h-13.11Z"/>
+<g class="bar" style="animation-delay:0.000s"><title>2025-12-23 · 2</title>
+<path fill="#3477d5" d="M95.25 216.0h13.11v-42.99h-13.11Z"/><path fill="#2156a7" d="M108.36 216.0l13.11 -9.83v-42.99l-13.11 9.83Z"/><path class="cap" style="animation-delay:-6.000s" fill="#56adfa" d="M95.25 173.01h13.11l13.11 -9.83h-13.11Z"/>
 </g>
-<g class="bar" style="animation-delay:0.046s"><title>2025-12-30 · 6</title>
-<path fill="#2aceb2" d="M124.88 216.96h13.11v-90.0h-13.11Z"/><path fill="#128695" d="M137.99 216.96l13.11 -9.83v-90.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.872s" fill="#8affde" d="M124.88 126.96h13.11l13.11 -9.83h-13.11Z"/>
+<g class="bar" style="animation-delay:0.023s"><title>2025-12-30 · 6</title>
+<path fill="#2aceb2" d="M110.07 216.48h13.11v-90.0h-13.11Z"/><path fill="#128695" d="M123.18 216.48l13.11 -9.83v-90.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.936s" fill="#8affde" d="M110.07 126.48h13.11l13.11 -9.83h-13.11Z"/>
 </g>
+<path fill="#162441" d="M124.88 216.96h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M137.99 216.96l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.872s" fill="#203452" d="M124.88 212.96h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M139.69 217.44h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M152.80 217.44l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.808s" fill="#203452" d="M139.69 213.44h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M154.51 217.92h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M167.62 217.92l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.744s" fill="#203452" d="M154.51 213.92h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M169.32 218.4h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M182.43 218.4l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.680s" fill="#203452" d="M169.32 214.40h13.11l13.11 -9.83h-13.11Z"/>
-<path fill="#162441" d="M184.14 218.88h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M197.25 218.88l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.616s" fill="#203452" d="M184.14 214.88h13.11l13.11 -9.83h-13.11Z"/>
-<g class="bar" style="animation-delay:0.161s"><title>2026-02-03 · 5</title>
-<path fill="#189cb9" d="M198.95 219.36h13.11v-79.42h-13.11Z"/><path fill="#157695" d="M212.06 219.36l13.11 -9.83v-79.42l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.552s" fill="#45dedb" d="M198.95 139.94h13.11l13.11 -9.83h-13.11Z"/>
+<g class="bar" style="animation-delay:0.138s"><title>2026-02-03 · 5</title>
+<path fill="#189cb9" d="M184.14 218.88h13.11v-79.42h-13.11Z"/><path fill="#157695" d="M197.25 218.88l13.11 -9.83v-79.42l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.616s" fill="#45dedb" d="M184.14 139.46h13.11l13.11 -9.83h-13.11Z"/>
 </g>
+<path fill="#162441" d="M198.95 219.36h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M212.06 219.36l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.552s" fill="#203452" d="M198.95 215.36h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M213.76 219.84h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M226.87 219.84l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.488s" fill="#203452" d="M213.76 215.84h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M228.58 220.32h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M241.69 220.32l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.424s" fill="#203452" d="M228.58 216.32h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M243.39 220.8h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M256.50 220.8l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.360s" fill="#203452" d="M243.39 216.80h13.11l13.11 -9.83h-13.11Z"/>
@@ -184,26 +183,25 @@
 <path fill="#162441" d="M821.12 239.52h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M834.23 239.52l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-2.864s" fill="#203452" d="M821.12 235.52h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M835.93 240.0h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M849.04 240.0l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-2.800s" fill="#203452" d="M835.93 236.00h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M850.75 240.48h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M863.86 240.48l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-2.736s" fill="#203452" d="M850.75 236.48h13.11l13.11 -9.83h-13.11Z"/>
-<path fill="#162441" d="M865.56 240.96h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M878.67 240.96l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-2.672s" fill="#203452" d="M865.56 236.96h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M80.44 228.0h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M93.55 228.0l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-6.000s" fill="#203452" d="M80.44 224.00h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M95.25 228.48h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M108.36 228.48l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.936s" fill="#203452" d="M95.25 224.48h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M110.07 228.96h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M123.18 228.96l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.872s" fill="#203452" d="M110.07 224.96h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M124.88 229.44h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M137.99 229.44l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.808s" fill="#203452" d="M124.88 225.44h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M139.69 229.92h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M152.80 229.92l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.744s" fill="#203452" d="M139.69 225.92h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M154.51 230.4h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M167.62 230.4l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.680s" fill="#203452" d="M154.51 226.40h13.11l13.11 -9.83h-13.11Z"/>
-<path fill="#162441" d="M169.32 230.88h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M182.43 230.88l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.616s" fill="#203452" d="M169.32 226.88h13.11l13.11 -9.83h-13.11Z"/>
-<g class="bar" style="animation-delay:0.161s"><title>2026-02-04 · 4</title>
-<path fill="#189cb9" d="M184.14 231.36h13.11v-68.23h-13.11Z"/><path fill="#157695" d="M197.25 231.36l13.11 -9.83v-68.23l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.552s" fill="#45dedb" d="M184.14 163.13h13.11l13.11 -9.83h-13.11Z"/>
+<g class="bar" style="animation-delay:0.138s"><title>2026-02-04 · 4</title>
+<path fill="#189cb9" d="M169.32 230.88h13.11v-68.23h-13.11Z"/><path fill="#157695" d="M182.43 230.88l13.11 -9.83v-68.23l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.616s" fill="#45dedb" d="M169.32 162.65h13.11l13.11 -9.83h-13.11Z"/>
 </g>
+<path fill="#162441" d="M184.14 231.36h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M197.25 231.36l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.552s" fill="#203452" d="M184.14 227.36h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M198.95 231.84h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M212.06 231.84l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.488s" fill="#203452" d="M198.95 227.84h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M213.76 232.32h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M226.87 232.32l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.424s" fill="#203452" d="M213.76 228.32h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M228.58 232.8h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M241.69 232.8l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.360s" fill="#203452" d="M228.58 228.80h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M243.39 233.28h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M256.50 233.28l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.296s" fill="#203452" d="M243.39 229.28h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M258.2 233.76h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M271.31 233.76l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.232s" fill="#203452" d="M258.2 229.76h13.11l13.11 -9.83h-13.11Z"/>
-<path fill="#162441" d="M273.02 234.24h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M286.13 234.24l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.168s" fill="#203452" d="M273.02 230.24h13.11l13.11 -9.83h-13.11Z"/>
-<g class="bar" style="animation-delay:0.322s"><title>2026-03-25 · 1</title>
-<path fill="#395799" d="M287.83 234.72h13.11v-27.67h-13.11Z"/><path fill="#28447b" d="M300.94 234.72l13.11 -9.83v-27.67l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.104s" fill="#507bc2" d="M287.83 207.05h13.11l13.11 -9.83h-13.11Z"/>
+<g class="bar" style="animation-delay:0.299s"><title>2026-03-25 · 1</title>
+<path fill="#395799" d="M273.02 234.24h13.11v-27.67h-13.11Z"/><path fill="#28447b" d="M286.13 234.24l13.11 -9.83v-27.67l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.168s" fill="#507bc2" d="M273.02 206.57h13.11l13.11 -9.83h-13.11Z"/>
 </g>
+<path fill="#162441" d="M287.83 234.72h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M300.94 234.72l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.104s" fill="#203452" d="M287.83 230.72h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M302.64 235.2h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M315.75 235.2l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.040s" fill="#203452" d="M302.64 231.20h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M317.46 235.68h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M330.57 235.68l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-4.976s" fill="#203452" d="M317.46 231.68h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M332.27 236.16h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M345.38 236.16l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-4.912s" fill="#203452" d="M332.27 232.16h13.11l13.11 -9.83h-13.11Z"/>
@@ -241,21 +239,18 @@
 <path fill="#162441" d="M806.31 251.52h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M819.42 251.52l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-2.864s" fill="#203452" d="M806.31 247.52h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M821.12 252.0h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M834.23 252.0l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-2.800s" fill="#203452" d="M821.12 248.00h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M835.93 252.48h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M849.04 252.48l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-2.736s" fill="#203452" d="M835.93 248.48h13.11l13.11 -9.83h-13.11Z"/>
-<path fill="#162441" d="M850.75 252.96h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M863.86 252.96l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-2.672s" fill="#203452" d="M850.75 248.96h13.11l13.11 -9.83h-13.11Z"/>
-<g class="bar" style="animation-delay:0.000s"><title>2025-12-18 · 2</title>
-<path fill="#3477d5" d="M65.63 240.0h13.11v-42.99h-13.11Z"/><path fill="#2156a7" d="M78.74 240.0l13.11 -9.83v-42.99l-13.11 9.83Z"/><path class="cap" style="animation-delay:-6.000s" fill="#56adfa" d="M65.63 197.01h13.11l13.11 -9.83h-13.11Z"/>
-</g>
+<path fill="#162441" d="M65.63 240.0h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M78.74 240.0l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-6.000s" fill="#203452" d="M65.63 236.00h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M80.44 240.48h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M93.55 240.48l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.936s" fill="#203452" d="M80.44 236.48h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M95.25 240.96h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M108.36 240.96l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.872s" fill="#203452" d="M95.25 236.96h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M110.07 241.44h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M123.18 241.44l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.808s" fill="#203452" d="M110.07 237.44h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M124.88 241.92h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M137.99 241.92l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.744s" fill="#203452" d="M124.88 237.92h13.11l13.11 -9.83h-13.11Z"/>
-<path fill="#162441" d="M139.69 242.4h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M152.80 242.4l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.680s" fill="#203452" d="M139.69 238.40h13.11l13.11 -9.83h-13.11Z"/>
-<g class="bar" style="animation-delay:0.138s"><title>2026-01-29 · 4</title>
-<path fill="#189cb9" d="M154.51 242.88h13.11v-68.23h-13.11Z"/><path fill="#157695" d="M167.62 242.88l13.11 -9.83v-68.23l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.616s" fill="#45dedb" d="M154.51 174.65h13.11l13.11 -9.83h-13.11Z"/>
+<g class="bar" style="animation-delay:0.115s"><title>2026-01-29 · 4</title>
+<path fill="#189cb9" d="M139.69 242.4h13.11v-68.23h-13.11Z"/><path fill="#157695" d="M152.80 242.4l13.11 -9.83v-68.23l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.680s" fill="#45dedb" d="M139.69 174.17h13.11l13.11 -9.83h-13.11Z"/>
 </g>
-<g class="bar" style="animation-delay:0.161s"><title>2026-02-05 · 1</title>
-<path fill="#395799" d="M169.32 243.36h13.11v-27.67h-13.11Z"/><path fill="#28447b" d="M182.43 243.36l13.11 -9.83v-27.67l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.552s" fill="#507bc2" d="M169.32 215.69h13.11l13.11 -9.83h-13.11Z"/>
+<g class="bar" style="animation-delay:0.138s"><title>2026-02-05 · 1</title>
+<path fill="#395799" d="M154.51 242.88h13.11v-27.67h-13.11Z"/><path fill="#28447b" d="M167.62 242.88l13.11 -9.83v-27.67l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.616s" fill="#507bc2" d="M154.51 215.21h13.11l13.11 -9.83h-13.11Z"/>
 </g>
+<path fill="#162441" d="M169.32 243.36h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M182.43 243.36l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.552s" fill="#203452" d="M169.32 239.36h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M184.14 243.84h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M197.25 243.84l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.488s" fill="#203452" d="M184.14 239.84h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M198.95 244.32h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M212.06 244.32l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.424s" fill="#203452" d="M198.95 240.32h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M213.76 244.8h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M226.87 244.8l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.360s" fill="#203452" d="M213.76 240.80h13.11l13.11 -9.83h-13.11Z"/>
@@ -284,10 +279,10 @@
 <path fill="#162441" d="M554.47 255.84h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M567.58 255.84l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.888s" fill="#203452" d="M554.47 251.84h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M569.29 256.32h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M582.40 256.32l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.824s" fill="#203452" d="M569.29 252.32h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M584.1 256.8h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M597.21 256.8l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.760s" fill="#203452" d="M584.1 252.80h13.11l13.11 -9.83h-13.11Z"/>
-<path fill="#162441" d="M598.92 257.28h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M612.03 257.28l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.696s" fill="#203452" d="M598.92 253.28h13.11l13.11 -9.83h-13.11Z"/>
-<g class="bar" style="animation-delay:0.851s"><title>2026-09-03 · 2</title>
-<path fill="#3477d5" d="M613.73 257.76h13.11v-42.99h-13.11Z"/><path fill="#2156a7" d="M626.84 257.76l13.11 -9.83v-42.99l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.632s" fill="#56adfa" d="M613.73 214.77h13.11l13.11 -9.83h-13.11Z"/>
+<g class="bar" style="animation-delay:0.828s"><title>2026-09-03 · 2</title>
+<path fill="#3477d5" d="M598.92 257.28h13.11v-42.99h-13.11Z"/><path fill="#2156a7" d="M612.03 257.28l13.11 -9.83v-42.99l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.696s" fill="#56adfa" d="M598.92 214.29h13.11l13.11 -9.83h-13.11Z"/>
 </g>
+<path fill="#162441" d="M613.73 257.76h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M626.84 257.76l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.632s" fill="#203452" d="M613.73 253.76h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M628.54 258.24h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M641.65 258.24l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.568s" fill="#203452" d="M628.54 254.24h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M643.36 258.72h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M656.47 258.72l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.504s" fill="#203452" d="M643.36 254.72h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M658.17 259.2h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M671.28 259.2l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.440s" fill="#203452" d="M658.17 255.20h13.11l13.11 -9.83h-13.11Z"/>
@@ -301,9 +296,8 @@
 <path fill="#162441" d="M776.68 263.04h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M789.79 263.04l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-2.928s" fill="#203452" d="M776.68 259.04h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M791.49 263.52h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M804.60 263.52l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-2.864s" fill="#203452" d="M791.49 259.52h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M806.31 264.0h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M819.42 264.0l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-2.800s" fill="#203452" d="M806.31 260.00h13.11l13.11 -9.83h-13.11Z"/>
-<path fill="#162441" d="M821.12 264.48h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M834.23 264.48l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-2.736s" fill="#203452" d="M821.12 260.48h13.11l13.11 -9.83h-13.11Z"/>
-<g class="bar" style="animation-delay:1.196s"><title>2026-12-17 · 1</title>
-<path fill="#395799" d="M835.93 264.96h13.11v-27.67h-13.11Z"/><path fill="#28447b" d="M849.04 264.96l13.11 -9.83v-27.67l-13.11 9.83Z"/><path class="cap" style="animation-delay:-2.672s" fill="#507bc2" d="M835.93 237.29h13.11l13.11 -9.83h-13.11Z"/>
+<g class="bar" style="animation-delay:1.173s"><title>2026-12-17 · 1</title>
+<path fill="#395799" d="M821.12 264.48h13.11v-27.67h-13.11Z"/><path fill="#28447b" d="M834.23 264.48l13.11 -9.83v-27.67l-13.11 9.83Z"/><path class="cap" style="animation-delay:-2.736s" fill="#507bc2" d="M821.12 236.81h13.11l13.11 -9.83h-13.11Z"/>
 </g>
 <path fill="#162441" d="M50.81 252.0h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M63.92 252.0l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-6.000s" fill="#203452" d="M50.81 248.00h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M65.63 252.48h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M78.74 252.48l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.936s" fill="#203452" d="M65.63 248.48h13.11l13.11 -9.83h-13.11Z"/>
@@ -342,10 +336,10 @@
 <path fill="#162441" d="M554.47 268.32h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M567.58 268.32l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.824s" fill="#203452" d="M554.47 264.32h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M569.29 268.8h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M582.40 268.8l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.760s" fill="#203452" d="M569.29 264.80h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M584.1 269.28h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M597.21 269.28l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.696s" fill="#203452" d="M584.1 265.28h13.11l13.11 -9.83h-13.11Z"/>
-<path fill="#162441" d="M598.92 269.76h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M612.03 269.76l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.632s" fill="#203452" d="M598.92 265.76h13.11l13.11 -9.83h-13.11Z"/>
-<g class="bar" style="animation-delay:0.874s"><title>2026-09-11 · 1</title>
-<path fill="#395799" d="M613.73 270.24h13.11v-27.67h-13.11Z"/><path fill="#28447b" d="M626.84 270.24l13.11 -9.83v-27.67l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.568s" fill="#507bc2" d="M613.73 242.57h13.11l13.11 -9.83h-13.11Z"/>
+<g class="bar" style="animation-delay:0.851s"><title>2026-09-11 · 1</title>
+<path fill="#395799" d="M598.92 269.76h13.11v-27.67h-13.11Z"/><path fill="#28447b" d="M612.03 269.76l13.11 -9.83v-27.67l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.632s" fill="#507bc2" d="M598.92 242.09h13.11l13.11 -9.83h-13.11Z"/>
 </g>
+<path fill="#162441" d="M613.73 270.24h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M626.84 270.24l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.568s" fill="#203452" d="M613.73 266.24h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M628.54 270.72h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M641.65 270.72l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.504s" fill="#203452" d="M628.54 266.72h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M643.36 271.2h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M656.47 271.2l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.440s" fill="#203452" d="M643.36 267.20h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M658.17 271.68h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M671.28 271.68l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.376s" fill="#203452" d="M658.17 267.68h13.11l13.11 -9.83h-13.11Z"/>
@@ -359,7 +353,6 @@
 <path fill="#162441" d="M776.68 275.52h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M789.79 275.52l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-2.864s" fill="#203452" d="M776.68 271.52h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M791.49 276.0h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M804.60 276.0l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-2.800s" fill="#203452" d="M791.49 272.00h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M806.31 276.48h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M819.42 276.48l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-2.736s" fill="#203452" d="M806.31 272.48h13.11l13.11 -9.83h-13.11Z"/>
-<path fill="#162441" d="M821.12 276.96h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M834.23 276.96l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-2.672s" fill="#203452" d="M821.12 272.96h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M36.0 264.0h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M49.11 264.0l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-6.000s" fill="#203452" d="M36.0 260.00h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M50.81 264.48h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M63.92 264.48l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.936s" fill="#203452" d="M50.81 260.48h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M65.63 264.96h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M78.74 264.96l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-5.872s" fill="#203452" d="M65.63 260.96h13.11l13.11 -9.83h-13.11Z"/>
@@ -397,10 +390,10 @@
 <path fill="#162441" d="M539.66 280.32h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M552.77 280.32l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.824s" fill="#203452" d="M539.66 276.32h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M554.47 280.8h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M567.58 280.8l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.760s" fill="#203452" d="M554.47 276.80h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M569.29 281.28h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M582.40 281.28l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.696s" fill="#203452" d="M569.29 277.28h13.11l13.11 -9.83h-13.11Z"/>
-<path fill="#162441" d="M584.1 281.76h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M597.21 281.76l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.632s" fill="#203452" d="M584.1 277.76h13.11l13.11 -9.83h-13.11Z"/>
-<g class="bar" style="animation-delay:0.874s"><title>2026-09-12 · 2</title>
-<path fill="#3477d5" d="M598.92 282.24h13.11v-42.99h-13.11Z"/><path fill="#2156a7" d="M612.03 282.24l13.11 -9.83v-42.99l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.568s" fill="#56adfa" d="M598.92 239.25h13.11l13.11 -9.83h-13.11Z"/>
+<g class="bar" style="animation-delay:0.851s"><title>2026-09-12 · 2</title>
+<path fill="#3477d5" d="M584.1 281.76h13.11v-42.99h-13.11Z"/><path fill="#2156a7" d="M597.21 281.76l13.11 -9.83v-42.99l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.632s" fill="#56adfa" d="M584.1 238.77h13.11l13.11 -9.83h-13.11Z"/>
 </g>
+<path fill="#162441" d="M598.92 282.24h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M612.03 282.24l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.568s" fill="#203452" d="M598.92 278.24h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M613.73 282.72h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M626.84 282.72l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.504s" fill="#203452" d="M613.73 278.72h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M628.54 283.2h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M641.65 283.2l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.440s" fill="#203452" d="M628.54 279.20h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M643.36 283.68h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M656.47 283.68l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-3.376s" fill="#203452" d="M643.36 279.68h13.11l13.11 -9.83h-13.11Z"/>
@@ -414,5 +407,4 @@
 <path fill="#162441" d="M761.86 287.52h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M774.97 287.52l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-2.864s" fill="#203452" d="M761.86 283.52h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M776.68 288.0h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M789.79 288.0l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-2.800s" fill="#203452" d="M776.68 284.00h13.11l13.11 -9.83h-13.11Z"/>
 <path fill="#162441" d="M791.49 288.48h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M804.60 288.48l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-2.736s" fill="#203452" d="M791.49 284.48h13.11l13.11 -9.83h-13.11Z"/>
-<path fill="#162441" d="M806.31 288.96h13.11v-4.0h-13.11Z"/><path fill="#0f2038" d="M819.42 288.96l13.11 -9.83v-4.0l-13.11 9.83Z"/><path class="cap" style="animation-delay:-2.672s" fill="#203452" d="M806.31 284.96h13.11l13.11 -9.83h-13.11Z"/>
-<text x="36" y="320">14/12/2025  –  19/12/2026</text><text x="924" y="320" text-anchor="end">Quanto mais alto, mais contribuições</text></svg>
+<text x="36" y="320">21/12/2025  –  20/12/2026</text><text x="924" y="320" text-anchor="end">Quanto mais alto, mais contribuições</text></svg>
